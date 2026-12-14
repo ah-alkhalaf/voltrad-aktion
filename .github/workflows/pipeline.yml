@@ -26,7 +26,7 @@ jobs:
 
       - name: Kein Preis mit 0,00 €
         run: |
-          if grep -n 'preis">0,00 €' index.html; then
+          if grep -nE 'preis">0[,.]00 €' index.html; then
             echo "Fehler: Mindestens ein Modell steht noch auf 0,00 €."
             exit 1
           fi
