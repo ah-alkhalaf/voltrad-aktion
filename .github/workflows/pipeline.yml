@@ -16,6 +16,8 @@ permissions:
 jobs:
   pruefen:
     name: Prüfen
+      - name: Begrüßung
+        run: echo "Prüfung für Voltrad startet"
     runs-on: ubuntu-latest          # ein frischer Linux-Rechner bei GitHub
     steps:
       - name: Code holen
